@@ -1,0 +1,13 @@
+[project]
+name = "bilingual-pdf-reader"
+version = "0.1.0"
+description = "Local bilingual PDF translation MVP"
+requires-python = ">=3.10"
+dependencies = [
+  "fastapi>=0.110",
+  "uvicorn>=0.29",
+  "pydantic>=2.6"
+]
+
+[tool.uvicorn]
+factory = true

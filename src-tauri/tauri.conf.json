@@ -1,0 +1,26 @@
+{
+  "build": {
+    "beforeDevCommand": "npm --prefix ../frontend run dev",
+    "beforeBuildCommand": "npm --prefix ../frontend run build",
+    "devPath": "http://localhost:1420",
+    "distDir": "../frontend/dist"
+  },
+  "package": {
+    "productName": "Local Bilingual PDF Reader",
+    "version": "0.1.0"
+  },
+  "tauri": {
+    "windows": [
+      {
+        "title": "Local Bilingual PDF Reader",
+        "width": 1280,
+        "height": 860
+      }
+    ],
+    "allowlist": {
+      "shell": {
+        "open": true
+      }
+    }
+  }
+}
